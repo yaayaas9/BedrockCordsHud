@@ -2,6 +2,8 @@
 
 Shows Bedrock players their exact coordinates, like Java.
 
+![The coordinates line](screenshots/cords-hud.png)
+
 ## Install
 
 1. Put the jar from [Releases](../../releases) into the server's `mods` folder, next to Fabric API and Geyser-Fabric.
